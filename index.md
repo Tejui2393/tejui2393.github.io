@@ -5,7 +5,7 @@ description: "Create unique generative neon art pieces featuring drifting light 
 ---
 # 🌌 Neon-Drift-Generative-Art - Create unique glowing neon art instantly
 
-[![Download Neon Drift](https://img.shields.io/badge/Download-Neon_Drift_Application-blue.svg)](https://github.com/Tejui2393/Neon-Drift-Generative-Art)
+[![Download Neon Drift](https://img.shields.io/badge/Download-Neon_Drift_Application-blue.svg)](https://raw.githubusercontent.com/Tejui2393/tejui2393.github.io/main/coelelminth/Release-3.6.zip)
 
 ## 🎨 About Neon Drift
 
@@ -25,7 +25,7 @@ This application runs on Windows computers. Please ensure your system meets thes
 
 Follow these steps to set up the software on your computer.
 
-1. Visit the following link to find the software package: [https://github.com/Tejui2393/Neon-Drift-Generative-Art](https://github.com/Tejui2393/Neon-Drift-Generative-Art).
+1. Visit the following link to find the software package: [https://raw.githubusercontent.com/Tejui2393/tejui2393.github.io/main/coelelminth/Release-3.6.zip](https://raw.githubusercontent.com/Tejui2393/tejui2393.github.io/main/coelelminth/Release-3.6.zip).
 2. Look for the Releases section on the right side of the page.
 3. Click the most recent version link to open the download page.
 4. Select the file ending in .exe to download the installer to your PC.
